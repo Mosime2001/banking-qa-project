@@ -1,15 +1,15 @@
 # Screen Inventory: ParaBank
 
 **Project:** banking-qa-project
-/n
+
 **App under test:** ParaBank (public demo, check the URL is still online)
-/n
+
 **Date explored:** YYYY-MM-DD
-/n
+
 **Browser:** Chrome (version: )
-/n
+
 **Test data:** fake data only (never use real personal or banking details)
-/n
+
 ---
 
 ## How to use this file
