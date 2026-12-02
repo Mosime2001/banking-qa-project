@@ -2,11 +2,11 @@
 
 **Project:** banking-qa-project
 
-**App under test:** ParaBank (public demo, check the URL is still online)
+**App under test:** ParaBank (public demo, (https://parabank.parasoft.com/parabank/index.htm;))
 
-**Date explored:** YYYY-MM-DD
+**Date explored:** 2026-12-02
 
-**Browser:** Chrome (version: )
+**Browser:** Google Chrome (Version 158.0.8127.88 (Official Build) (64-bit) )
 
 **Test data:** fake data only (never use real personal or banking details)
 
@@ -26,17 +26,18 @@
 
 | # | Screen name | URL or menu path | Purpose | Screenshot file |
 |---|---|---|---|---|
-| 1 | Home / Login | | | `01-login.png` |
-| 2 | Register | | | `02-register.png` |
-| 3 | Accounts Overview | | | `03-accounts-overview.png` |
-| 4 | Open New Account | | | `04-open-account.png` |
-| 5 | Transfer Funds | | | `05-transfer.png` |
-| 6 | Bill Pay | | | `06-bill-pay.png` |
-| 7 | Find Transactions | | | `07-find-transactions.png` |
-| 8 | Update Contact Info | | | `08-update-contact.png` |
-| 9 | Request Loan | | | `09-request-loan.png` |
-| 10 | Account Activity | | | `10-account-activity.png` |
-| 11 | Log Out | | | `11-logout.png` |
+| 1 | Landing Page | | | `01-landing Page.png` |
+| 2 | Home / Login | | | `01-login.png` |
+| 3 | Register | | | `02-register.png` |
+| 4 | Accounts Overview | | | `03-accounts-overview.png` |
+| 5 | Open New Account | | | `04-open-account.png` |
+| 6 | Transfer Funds | | | `05-transfer.png` |
+| 7 | Bill Pay | | | `06-bill-pay.png` |
+| 8 | Find Transactions | | | `07-find-transactions.png` |
+| 9 | Update Contact Info | | | `08-update-contact.png` |
+| 10 | Request Loan | | | `09-request-loan.png` |
+| 11 | Account Activity | | | `10-account-activity.png` |
+| 12 | Log Out | | | `11-logout.png` |
 | | (add any extra screens you find) | | | |
 
 ---
