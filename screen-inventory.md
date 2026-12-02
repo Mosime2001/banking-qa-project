@@ -2,7 +2,7 @@
 
 **Project:** banking-qa-project
 
-**App under test:** ParaBank (public demo, (https://parabank.parasoft.com/parabank/index.htm;))
+**App under test:** ParaBank (public demo, [https://parabank.parasoft.com/parabank/index.htm;])
 
 **Date explored:** 2026-12-02
 
