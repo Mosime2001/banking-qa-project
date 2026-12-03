@@ -40,7 +40,7 @@
 | 6 | Transfer Funds | https://parabank.parasoft.com/parabank/transfer.htm | Move money between accounts | `05_Transfer_funds__Screenshort_02Dec2026.png` |
 | 7 | Bill Pay | https://parabank.parasoft.com/parabank/billpay.htm | Pay Bills | `06_Bill_Payment_Service_Screenshort_02Dec2026.png` |
 | 8 | Find Transactions | https://parabank.parasoft.com/parabank/findtrans.htm | Track Transactions' statuses | `07_Find_transaction_By_Date_Screenshort_02Dec2026.png` |
-| 9 | Update Contact Info | https://parabank.parasoft.com/parabank/updateprofile.htm | Update Profile Details | `08-update-contact.png` |
+| 9 | Update Contact Info | https://parabank.parasoft.com/parabank/updateprofile.htm | Update Profile Details | `08_Update_Contact_Info_Screenshort_02Dec2026.png` |
 | 10 | Request Loan | https://parabank.parasoft.com/parabank/requestloan.htm | Make Loan Requests | `09-request-loan.png` |
 | 11 | Account Activity |https://parabank.parasoft.com/parabank/activity.htm?id=28218 | Access an Account | `10-account-activity.png` |
 | 12 | Log Out | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Exit Account | `11-logout.png` |
