@@ -36,7 +36,7 @@
 | 2 | Home / Login | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Signing In| `01-login.png` |
 | 3 | Register | https://parabank.parasoft.com/parabank/register.htm | Create new customer | `02_Register_Screenshort_02Dec2026.png` |
 | 4 | Accounts Overview | https://parabank.parasoft.com/parabank/overview.htm | Acessing Balances | `03_Accounts_Overview_Screenshot_02_Dec2026.png` |
-| 5 | Open New Account |https://parabank.parasoft.com/parabank/openaccount.htm | Add checking or savings | `docs/screenshots/04a_Open_New_Account__Screenshort_02Dec2026.png` |
+| 5 | Open New Account |https://parabank.parasoft.com/parabank/openaccount.htm | Add checking or savings | `04a_Open_New_Account__Screenshort_02Dec2026.png` |
 | 6 | Transfer Funds | https://parabank.parasoft.com/parabank/transfer.htm | Move money between accounts | `05-transfer.png` |
 | 7 | Bill Pay | https://parabank.parasoft.com/parabank/billpay.htm | Pay Bills | `06-bill-pay.png` |
 | 8 | Find Transactions | https://parabank.parasoft.com/parabank/findtrans.htm | Track Transactions' statuses | `07-find-transactions.png` |
