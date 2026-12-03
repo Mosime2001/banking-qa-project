@@ -9,7 +9,9 @@
 **Browser:** Google Chrome (Version 158.0.8127.88 (Official Build) (64-bit) )
 
 **Test data:** Username: PerfTest1
+
                Passowrd: @Password
+               
                Account Number: 28218
 
 ---
