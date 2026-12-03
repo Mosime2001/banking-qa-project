@@ -35,7 +35,7 @@
 | 1 | Landing Page | https://parabank.parasoft.com/parabank/index.htm | Accessing Website | `01-landing Page.png` |
 | 2 | Home / Login | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Signing In| `01-login.png` |
 | 3 | Register | https://parabank.parasoft.com/parabank/register.htm | Create new customer | `02-register.png` |
-| 4 | Accounts Overview | https://parabank.parasoft.com/parabank/overview.htm | Acessing Balances | `03-accounts-overview.png` |
+| 4 | Accounts Overview | https://parabank.parasoft.com/parabank/overview.htm | Acessing Balances | `03_Accounts_Overview_Screenshot_02_Dec2026.png` |
 | 5 | Open New Account |https://parabank.parasoft.com/parabank/openaccount.htm | Add checking or savings | `04-open-account.png` |
 | 6 | Transfer Funds | https://parabank.parasoft.com/parabank/transfer.htm | Move money between accounts | `05-transfer.png` |
 | 7 | Bill Pay | https://parabank.parasoft.com/parabank/billpay.htm | Pay Bills | `06-bill-pay.png` |
