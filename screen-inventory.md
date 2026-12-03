@@ -32,7 +32,7 @@
 
 | # | Screen name | URL or menu path | Purpose | Screenshot file |
 |---|---|---|---|---|
-| 1 | Landing Page | https://parabank.parasoft.com/parabank/index.htm | Accessing Website | `01_Landing_Page_Screenshot_04Dec2026.png` |
+| 1 | Landing Page | https://parabank.parasoft.com/parabank/index.htm | Accessing Website | `00_Landing_Page_Screenshot_04Dec2026.png` |
 | 2 | Home / Login | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Signing In| `01-login.png` |
 | 3 | Register | https://parabank.parasoft.com/parabank/register.htm | Create new customer | `02_Register_Screenshort_02Dec2026.png` |
 | 4 | Accounts Overview | https://parabank.parasoft.com/parabank/overview.htm | Acessing Balances | `03_Accounts_Overview_Screenshot_02_Dec2026.png` |
