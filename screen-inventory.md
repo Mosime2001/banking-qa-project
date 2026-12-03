@@ -43,7 +43,7 @@
 | 9 | Update Contact Info | https://parabank.parasoft.com/parabank/updateprofile.htm | Update Profile Details | `08_Update_Contact_Info_Screenshort_02Dec2026.png` |
 | 10 | Request Loan | https://parabank.parasoft.com/parabank/requestloan.htm | Make Loan Requests | `09_RequestLoan_Screenshort_02Dec2026.png` |
 | 11 | Account Activity |https://parabank.parasoft.com/parabank/activity.htm?id=28218 | Access an Account | `10-account-activity.png` |
-| 12 | Log Out | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Exit Account | `11-logout.png` |
+| 12 | Log Out | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Exit Account | `01-landing Page.png` |
 | | (add any extra screens you find) | | | |
 
 ---
