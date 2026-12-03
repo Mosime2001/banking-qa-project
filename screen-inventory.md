@@ -8,7 +8,9 @@
 
 **Browser:** Google Chrome (Version 158.0.8127.88 (Official Build) (64-bit) )
 
-**Test data:** fake data only (never use real personal or banking details)
+**Test data:** Username: PerfTest1
+               Passowrd: @Password
+               Account Number: 28218
 
 ---
 
@@ -26,9 +28,9 @@
 
 | # | Screen name | URL or menu path | Purpose | Screenshot file |
 |---|---|---|---|---|
-| 1 | Landing Page |https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | | `01-landing Page.png` |
-| 2 | Home / Login | | | `01-login.png` |
-| 3 | Register | | | `02-register.png` |
+| 1 | Landing Page | https://parabank.parasoft.com/parabank/index.htm | | `01-landing Page.png` |
+| 2 | Home / Login | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | | `01-login.png` |
+| 3 | Register | https://parabank.parasoft.com/parabank/register.htm | | `02-register.png` |
 | 4 | Accounts Overview | https://parabank.parasoft.com/parabank/overview.htm | | `03-accounts-overview.png` |
 | 5 | Open New Account |https://parabank.parasoft.com/parabank/openaccount.htm | | `04-open-account.png` |
 | 6 | Transfer Funds | https://parabank.parasoft.com/parabank/transfer.htm | | `05-transfer.png` |
@@ -36,7 +38,7 @@
 | 8 | Find Transactions | https://parabank.parasoft.com/parabank/findtrans.htm | | `07-find-transactions.png` |
 | 9 | Update Contact Info | https://parabank.parasoft.com/parabank/updateprofile.htm | | `08-update-contact.png` |
 | 10 | Request Loan | https://parabank.parasoft.com/parabank/requestloan.htm | | `09-request-loan.png` |
-| 11 | Account Activity | | | `10-account-activity.png` |
+| 11 | Account Activity |https://parabank.parasoft.com/parabank/activity.htm?id=28218 | | `10-account-activity.png` |
 | 12 | Log Out | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | | `11-logout.png` |
 | | (add any extra screens you find) | | | |
 
