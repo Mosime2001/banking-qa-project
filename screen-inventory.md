@@ -52,9 +52,9 @@
 
 Copy this block once for every screen in the list above.
 
-### Screen: ________________
+### Screen: Landing Page
 
-**Purpose:**
+**Purpose:** It is the website/Application page that grants us assurance of interacting with the desired website.
 
 **Fields and buttons**
 
@@ -73,6 +73,25 @@ Copy this block once for every screen in the list above.
 -
 
 ---
+### Screen: 
+
+**Purpose:**
+
+**Fields and buttons**
+
+| Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+
+**What happens next**
+- On success:
+- On error (try bad input and note the message):
+
+**Things I noticed** (questions, oddities, possible bugs)
+-
+-
 
 ## 3. Main journeys I found
 
