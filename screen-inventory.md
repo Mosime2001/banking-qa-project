@@ -33,7 +33,7 @@
 | 10 | Request Loan | https://parabank.parasoft.com/parabank/requestloan.htm | Make Loan Requests | `09_RequestLoan_Screenshort_02Dec2026.png` |
 | 11 | Account Activity |https://parabank.parasoft.com/parabank/activity.htm?id=28218 | Access an Account | `10-account-activity.png` |
 | 12 | Log Out | https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC | Exit Account | `01_LoginPage_Screenshot_04Dec2026.png` |
-| | (add any extra screens you find) | | | |
+| | (Extra Screenshots) | | | |
 
 ---
 
