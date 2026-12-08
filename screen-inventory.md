@@ -67,7 +67,7 @@ Copy this block once for every screen in the list above.
 |Register|Link|n/a|n/a|Goes to the Register page(register.htm)|
 |Header Menu: About Us, Services, Products, Locations, Admin Page|Links|n/a|n/a|Products and Locations go to parasoft.com, an external site|
 |ATM Services: Withdraw Funds, Transfer Funds, Check Balances, Make Deposits|n/a|n/a|Duplicate the menu links|
-|Online Services: Bill Pay, Account History, Transfer Funds|n/a|n/a|See "Things I noticed"|
+|Online Services: Bill Pay, Account History, Transfer Funds|n/a|n/a|WSDL file:ParaBank's SOAP web service|
 |Latest News|Link|n/a|n/a|Go to the news page|
 |Read More|Link|n/a|n/a|Go to the news page|
 |Home Icon|Button|n/a|n/a|Takes you back to main menu|
