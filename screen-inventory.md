@@ -54,23 +54,37 @@ Copy this block once for every screen in the list above.
 
 ### Screen: Landing Page
 
-**Purpose:** It is the website/Application page that grants us assurance of interacting with the desired website.
+**Purpose:** The public entry page of ParaBank. It lets a customer log in or register, and it gives links to information about the bank's services and news.
 
 **Fields and buttons**
 
 | Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
-
+| Username| Text| Verify: leave empty and click Log In| Verify: max length, spaces, special characters	In the Customer| In the Customer Login box |
+|Password |Masked Password| Verify: leave empty and click Log In| Verify: max length, spaces, special characters In the Customer| Check that characters are hidden|
+|Login |Button | n/a|n/a | Takes you to Accounts Overview on success|
+|Forgot login info?|Link|n/a|n/a|Goes to the lookup page (lookup.htm)|
+|Register|Link|n/a|n/a|Goes to the Register page(register.htm)|
+|Header Menu: About Us, Services, Products, Locations, Admin Page|Links|n/a|n/a|Products and Locations go to parasoft.com, an external site|
+|ATM Services: Withdraw Funds, Transfer Funds, Check Balances, Make Deposits|n/a|n/a|Duplicate the menu links|
+|Online Services: Bill Pay, Account History, Transfer Funds|n/a|n/a|See "Things I noticed"|
+|Latest News|Link|n/a|n/a|Go to the news page|
+|Read More|Link|n/a|n/a|Go to the news page|
+|Home Icon|Button|n/a|n/a|Takes you back to main menu|
+|ParaSoft Demo Website Icon|Button|n/a|n/a|redirects to about website (about.htm)|
+|Customer Care Icon|Button|n/a|n/a|Redirects you to customer care filling form (contact.htm)|
+|Footer Menu: Home, Site Map, Contact Us|Links|n/a|n/a|Repeat the top menu|
 **What happens next**
-- On success:
-- On error (try bad input and note the message):
+- On success: with a valid username and password, you land on Accounts Overview.
+- On error: Please enter a username and password., An internal error has occurred and has been logged., Invalid login details.
 
 **Things I noticed** (questions, oddities, possible bugs)
 -
--
+- "Solutions" in the menu appears to be a heading, not a link.
+- Products and Locations leave ParaBank for the Parasoft website. Therefore, they are out of scope for this test plan.
+- The Latest News date changes (it currently shows today's date), so the date must not be a fixed date for the test.
+- Find by Transaction Id: I can't track the transaction ID anywhere whenever i make transaction, and when i try to find transaction by ID it fails.
+- Parabank username: does not enforce max and min username characters
 
 ---
 ### Screen: 
