@@ -15,17 +15,6 @@
             Passowrd: @Password
                          
             Account Number: 28218
-
----
-
-## How to use this file
-
-1. Use the app by hand, one screen at a time.
-2. Add one row per screen in the table below.
-3. Save a screenshot of each screen in `docs/screenshots/` and name it like `01-register.png`.
-4. In "Things I noticed", write questions and oddities. These become test ideas in Week 2.
-5. Do not worry about being perfect. Tidy notes are enough.
-
 ---
 
 ## 1. Screen list
@@ -49,8 +38,6 @@
 ---
 
 ## 2. Fields and actions per screen
-
-Copy this block once for every screen in the list above.
 
 ### Screen: Landing Page
 
