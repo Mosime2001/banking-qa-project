@@ -89,7 +89,7 @@
 |Address | Numbers and Letters |Verify: leave empty and click Register | Required: Yes |n/a |Valid inputs results to account to be created|
 |City |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
 | State| Text|Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Zip Code |code of numbers |Verify: leave empty and click Register |Required: Yes |n/a |Valid inputs results to account to be created|
+|Zip Code |Number code|Verify: leave empty and click Register |Required: Yes |n/a |Valid inputs results to account to be created|
 |Phone # | Numbers | Verify: leave empty and click Register|Required: Yes  |n/a|Valid inputs results to account to be created|
 |SSN |Special Characters |Verify: leave empty and click Register |Required: Yes |n/a|Valid inputs results to account to be created|
 | Username |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
