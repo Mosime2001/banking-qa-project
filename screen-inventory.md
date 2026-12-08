@@ -112,7 +112,7 @@ Write each journey as a short chain of screens. Use this on Friday to draw your 
 - Register: Home, Register, Accounts Overview
 - Login: Home, Login, Accounts Overview
 - Transfer funds: Accounts Overview, Transfer Funds, Confirmation
-- Bill pay: ____________________
+- Bill pay: Accounts Overview, Pay Bill, Confirmation
 - Find transactions: ____________________
 - Request loan: ____________________
 - (add more)
