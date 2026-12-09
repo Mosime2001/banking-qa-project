@@ -104,6 +104,35 @@
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
 - All the fields must be filled in.
 
+### Screen: Register
+
+**Purpose:** It allows the customers that do not have login details as yet to register their new accounts.
+**NB:** The side bar's features are similar to Landing & Login Page, Therefore, I will exclude the similarities that it shares with Landing & Login Page on Fields and buttons of register screen.
+
+**Fields and buttons**
+
+| Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
+|---|---|---|---|---|
+|First Name |Text |Verify: leave empty and click Register | Required: Yes | n/a| Valid inputs results to account to be created|
+|Last Name |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+|Address | Numbers and Letters |Verify: leave empty and click Register | Required: Yes |n/a |Valid inputs results to account to be created|
+|City |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+| State| Text|Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+|Zip Code |Number code|Verify: leave empty and click Register |Required: Yes |n/a |Valid inputs results to account to be created|
+|Phone # | Numbers | Verify: leave empty and click Register|Required: Yes  |n/a|Valid inputs results to account to be created|
+|SSN |Special Characters |Verify: leave empty and click Register |Required: Yes |n/a|Valid inputs results to account to be created|
+| Username |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+|Password |Masked Password |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+|Confirm |Masked Password | Verify: leave empty and click Register| Required: Yes |n/a |Valid inputs results to account to be created|
+
+- **On success:** With valid input data, the customer can register a new account.
+- **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
+- **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
+
+**Things I noticed** (questions, oddities, possible bugs)
+- Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
+- All the fields must be filled in.
+
 ## 3. Main journeys I found
 
 Write each journey as a short chain of screens. Use this on Friday to draw your flow diagram.
