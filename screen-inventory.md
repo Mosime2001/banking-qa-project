@@ -66,7 +66,7 @@
 - **On success:** with a valid username and password, you land on Accounts Overview.
 - **On error:** Please enter a username and password., An internal error has occurred and has been logged., Invalid login details.
 
-**Things I noticed** (questions, oddities, possible bugs)
+**Odd Things I noticed** 
 -
 - "Solutions" in the menu appears to be a heading, not a link.
 - Products and Locations leave ParaBank for the Parasoft website. Therefore, they are out of scope for this test plan.
@@ -100,7 +100,7 @@
 - **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
 - **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
 
-**Things I noticed** (questions, oddities, possible bugs)
+**Odd Things I noticed** (questions, oddities, possible bugs)
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
 - All the fields must be filled in.
 
@@ -129,7 +129,7 @@
 - **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
 - **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
 
-**Things I noticed** (questions, oddities, possible bugs)
+**Odd Things I noticed** (questions, oddities, possible bugs)
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
 - All the fields must be filled in.
 
