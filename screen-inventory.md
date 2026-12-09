@@ -62,9 +62,9 @@
 |Customer Care Icon|Button|n/a|n/a|Redirects you to customer care filling form (contact.htm)|
 |Footer Menu: Home, Site Map, Contact Us|Links|n/a|n/a|Repeat the top menu|
 
-**What happens next**
-- On success: with a valid username and password, you land on Accounts Overview.
-- On error: Please enter a username and password., An internal error has occurred and has been logged., Invalid login details.
+
+- **On success:** with a valid username and password, you land on Accounts Overview.
+- **On error:** Please enter a username and password., An internal error has occurred and has been logged., Invalid login details.
 
 **Things I noticed** (questions, oddities, possible bugs)
 -
@@ -96,10 +96,9 @@
 |Password |Masked Password |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
 |Confirm |Masked Password | Verify: leave empty and click Register| Required: Yes |n/a |Valid inputs results to account to be created|
 
-**What happens next**
-- On success: With valid input data, the customer can register a new account.
-- On error: if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
-- On error: if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
+- **On success:** With valid input data, the customer can register a new account.
+- **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
+- **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
 
 **Things I noticed** (questions, oddities, possible bugs)
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
