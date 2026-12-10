@@ -47,24 +47,25 @@
 
 | Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
 |---|---|---|---|---|
-| Username| Text| Verify: leave empty and click Log In| Verify: max length, spaces, special characters	In the Customer| In the Customer Login box |
-|Password |Masked Password| Verify: leave empty and click Log In| Verify: max length, spaces, special characters In the Customer| Check that characters are hidden|
+| Username| Text| Yes |no| In the Customer Login box |
+|Password |Masked Password| yes |no| Check that characters are hidden|
 |Login |Button | n/a|n/a | Takes you to Accounts Overview on success|
 |Forgot login info?|Link|n/a|n/a|Goes to the lookup page (lookup.htm)|
 |Register|Link|n/a|n/a|Goes to the Register page(register.htm)|
 |Header Menu: About Us, Services, Products, Locations, Admin Page|Links|n/a|n/a|Products and Locations go to parasoft.com, an external site|
-|ATM Services: Withdraw Funds, Transfer Funds, Check Balances, Make Deposits|n/a|n/a|WSDL file:ParaBank's SOAP web service|Technical Description of an API|
-|Online Services: Bill Pay, Account History, Transfer Funds|n/a|n/a|WSDL file:ParaBank's SOAP web service| Technical Description of an API|
-|Latest News|Link|n/a|n/a|Go to the news page|
-|Read More|Link|n/a|n/a|Go to the news page|
-|Home Icon|Button|n/a|n/a|Takes you back to main menu|
+|ATM Services: Withdraw Funds, Transfer Funds, Check Balances, Make Deposits|Link|no|no|Technical Description of an API|
+|Online Services: Bill Pay, Account History, Transfer Funds|Link|no|no|Technical Description of an API|
+|Latest News|Link|no|no|Go to the news page|
+|Read More|Link|no|no|Go to the news page|
+|Home Icon|Button|no|no|Takes you back to main menu|
 |ParaSoft Demo Website Icon|Button|n/a|n/a|redirects to about website (about.htm)|
 |Customer Care Icon|Button|n/a|n/a|Redirects you to customer care filling form (contact.htm)|
 |Footer Menu: Home, Site Map, Contact Us|Links|n/a|n/a|Repeat the top menu|
 
 
 - **On success:** with a valid username and password, you land on Accounts Overview.
-- **On error:** Please enter a username and password., An internal error has occurred and has been logged., Invalid login details.
+- **On error:** Please enter a username and password, An internal error has occurred and has been logged, Invalid login details.
+- **On error:** After logging out, trying to log back in with the same registered username and password fails with the message "The username and password could not be verified."
 
 **Odd Things I noticed** 
 -
@@ -73,6 +74,7 @@
 - The Latest News date changes (it currently shows today's date), so the date must not be a fixed date for the test.
 - Find by Transaction Id: I can't track the transaction ID anywhere whenever i make transaction, and when i try to find transaction by ID it fails.
 - Parabank username: does not enforce max and min username characters
+- After logging out, trying to log back in with the same registered username and password fails with the message "The username and password could not be verified." most logical reason is that shared demo's data gets reset.
 
 ---
 ### Screen: Register
@@ -84,55 +86,66 @@
 
 | Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
 |---|---|---|---|---|
-|First Name |Text |Verify: leave empty and click Register | Required: Yes | n/a| Valid inputs results to account to be created|
-|Last Name |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
+|First Name |Text |Verify: leave empty and click Register | Required: Yes | Valid inputs results to account to be created|
+|Last Name |Text |Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
 |Address | Numbers and Letters |Verify: leave empty and click Register | Required: Yes |n/a |Valid inputs results to account to be created|
-|City |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-| State| Text|Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Zip Code |Number code|Verify: leave empty and click Register |Required: Yes |n/a |Valid inputs results to account to be created|
-|Phone # | Numbers | Verify: leave empty and click Register|Required: Yes  |n/a|Valid inputs results to account to be created|
-|SSN |Special Characters |Verify: leave empty and click Register |Required: Yes |n/a|Valid inputs results to account to be created|
-| Username |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Password |Masked Password |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Confirm |Masked Password | Verify: leave empty and click Register| Required: Yes |n/a |Valid inputs results to account to be created|
+|City |Text |Verify: leave empty and click Register |Required: Yes |Valid inputs results to account to be created|
+| State| Text|Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
+|Zip Code |Number code|Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
+|Phone # | Numbers | Verify: leave empty and click Register|Required: Yes|Valid inputs results to account to be created|
+|SSN |Special Characters |Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
+| Username |Text |Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
+|Password |Masked Password |Verify: leave empty and click Register |Required: Yes|Valid inputs results to account to be created|
+|Confirm |Masked Password | Verify: leave empty and click Register| Required: Yes|Valid inputs results to account to be created|
 
 - **On success:** With valid input data, the customer can register a new account.
 - **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
 - **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
 
-**Odd Things I noticed** (questions, oddities, possible bugs)
+**Odd Things I noticed**
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
 - All the fields must be filled in.
 
-### Screen: Register
+### Screen: Accounts Overviews
 
-**Purpose:** It allows the customers that do not have login details as yet to register their new accounts.
+**Purpose:** It Shows a customer that is logged-in and all of their accounts with balances, and allows them to open an account's activity or start another banking task
 **NB:** The side bar's features are similar to Landing & Login Page, Therefore, I will exclude the similarities that it shares with Landing & Login Page on Fields and buttons of register screen.
 
 **Fields and buttons**
 
 | Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
 |---|---|---|---|---|
-|First Name |Text |Verify: leave empty and click Register | Required: Yes | n/a| Valid inputs results to account to be created|
-|Last Name |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Address | Numbers and Letters |Verify: leave empty and click Register | Required: Yes |n/a |Valid inputs results to account to be created|
-|City |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-| State| Text|Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Zip Code |Number code|Verify: leave empty and click Register |Required: Yes |n/a |Valid inputs results to account to be created|
-|Phone # | Numbers | Verify: leave empty and click Register|Required: Yes  |n/a|Valid inputs results to account to be created|
-|SSN |Special Characters |Verify: leave empty and click Register |Required: Yes |n/a|Valid inputs results to account to be created|
-| Username |Text |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Password |Masked Password |Verify: leave empty and click Register |Required: Yes  |n/a |Valid inputs results to account to be created|
-|Confirm |Masked Password | Verify: leave empty and click Register| Required: Yes |n/a |Valid inputs results to account to be created|
+|Accounts Link| Links | Required: no | n/a| Link that redirects you to account services(Account details and Account activity |
 
-- **On success:** With valid input data, the customer can register a new account.
-- **On error:** if any of the fields have Missing data then it results to " ***** is required" error (i.e First name is required).
-- **On error:** if the username already exists, then it sends the "Username already exist", and if the password is incorrect, it also sends an error of "the Password is inccorect"
+- **On success:** You can see your account number, account type, available balances.
+- **On success:** you can also see a drop downs of Activity period and activity type, as well as a "GO" button.
+- **On error:** No errors can be identified so far.
 
-**Odd Things I noticed** (questions, oddities, possible bugs)
+
+**Odd Things I noticed** 
 - Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
 - All the fields must be filled in.
 
+---
+### Screen: Open New Account
+
+**Purpose:** Lets a logged-in customer open a new checking or savings account, funded by a deposit from one of their existing accounts."
+**NB:** The side bar's features are similar to Landing & Login Page, Therefore, I will exclude the similarities that it shares with Landing & Login Page on Fields and buttons of register screen.
+
+**Fields and buttons**
+
+| Field / button | Type (text, number, dropdown, button) | Required? | Accepts / limits | Notes |
+|---|---|---|---|---|
+|Account Type| Dropdown |n/a| Required: yes | n/a| Link that redirects you to account services(Account details and Account activity |
+
+- **On success:** You can see your account number, account type, available balances.
+- **On success:** you can also see a drop downs of Activity period and activity type, as well as a "GO" button.
+- **On error:** No errors can be identified so far.
+
+**Odd Things I noticed** 
+- Side bar contains similar structure of the Customer login. The only difference is that on this page, the register filling form pops up to allow user to enter their personal details.
+- All the fields must be filled in.
+    
 ## 3. Main journeys I found
 
 Write each journey as a short chain of screens. Use this on Friday to draw your flow diagram.
